@@ -38,6 +38,13 @@ yarn dev
 
 ---
 
+### Windows 安装说明
+
+使用 Python 3.12，按上述 Conda 步骤安装和启动即可。Windows 会跳过
+`uvloop`，Uvicorn 默认自动选择标准库 `asyncio`；Linux/macOS 仍使用 `uvloop`。
+如果旧版本安装时报 `RuntimeError: uvloop does not support Windows at the moment`，
+请更新仓库后重新运行 `pip install -r requirements.txt --no-cache-dir`。
+
 ## Docker 部署
 
 使用 Docker Compose 一键启动所有服务：
